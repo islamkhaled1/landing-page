@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Golden Brew Cafe</title>
+	<meta name="description" content="Golden Brew Cafe - artisan coffee, cozy atmosphere, and unforgettable moments.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="site-header">
+		<a class="brand" href="#hero">Golden Brew</a>
+		<nav class="nav-links" aria-label="Main navigation">
+			<a href="#about">About</a>
+			<a href="#menu">Menu</a>
+			<a href="#gallery">Gallery</a>
+			<a href="#contact">Contact</a>
+		</nav>
+	</header>
+
+	<main>
+		<section id="hero" class="hero section">
+			<div class="hero-overlay"></div>
+			<div class="hero-content reveal">
+				<h1>Golden Brew Cafe</h1>
+				<p class="tagline">Warm lights, rich espresso, and moments worth savoring.</p>
+				<div class="hero-actions">
+					<a class="btn btn-primary" href="#menu">View Menu</a>
+					<a class="btn btn-secondary" href="#contact">Contact Us</a>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="about section section-pad">
+			<div class="container about-grid">
+				<div class="about-copy reveal">
+					<h2>About Us</h2>
+					<p>
+						At Golden Brew, every cup tells a story. From hand-pulled espresso to silky signature lattes,
+						we craft drinks that match the mood of your day. Our cozy interiors, curated music, and welcoming
+						team make every visit feel like a small escape in the heart of the city.
+					</p>
+				</div>
+				<figure class="about-media reveal">
+					<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80" alt="Barista preparing coffee behind the cafe counter">
+				</figure>
+			</div>
+		</section>
+
+		<section id="menu" class="menu section section-pad">
+			<div class="container">
+				<div class="section-head reveal">
+					<h2>Our Menu</h2>
+					<p>Discover handcrafted drinks and desserts, served fresh daily at Golden Brew.</p>
+				</div>
+				<div class="menu-filter-wrap reveal">
+					<div class="menu-filters" role="group" aria-label="Filter menu categories">
+						<button class="filter-btn is-active" type="button" data-filter="all">All</button>
+						<button class="filter-btn" type="button" data-filter="hot">Hot</button>
+						<button class="filter-btn" type="button" data-filter="iced">Iced</button>
+						<button class="filter-btn" type="button" data-filter="frappe">Frappé</button>
+						<button class="filter-btn" type="button" data-filter="mojito">Mojito</button>
+						<button class="filter-btn" type="button" data-filter="smoothies">Smoothies</button>
+						<button class="filter-btn" type="button" data-filter="milkshakes">Milkshakes</button>
+						<button class="filter-btn" type="button" data-filter="desserts">Desserts</button>
+						<button class="filter-btn" type="button" data-filter="matcha-boba">Matcha &amp; Boba</button>
+					</div>
+				</div>
+				<div id="menuCategories" class="menu-categories"></div>
+			</div>
+		</section>
+
+		<section id="gallery" class="gallery section section-pad">
+			<div class="container">
+				<div class="section-head reveal">
+					<h2>Inside Golden Brew</h2>
+					<p>A cozy blend of modern comfort, earthy tones, and coffee aroma.</p>
+				</div>
+				<div class="gallery-grid">
+					<figure class="gallery-item reveal">
+						<img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=80" alt="Cafe seating with warm lighting">
+					</figure>
+					<figure class="gallery-item reveal">
+						<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Coffee bar with wooden design">
+					</figure>
+					<figure class="gallery-item reveal">
+						<img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=80" alt="Friends enjoying coffee at table">
+					</figure>
+					<figure class="gallery-item reveal">
+						<img src="https://images.unsplash.com/photo-1463797221720-6b07e6426c24?auto=format&fit=crop&w=900&q=80" alt="Close-up of coffee cups on wooden tray">
+					</figure>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" class="contact section section-pad">
+			<div class="container contact-grid">
+				<div class="contact-info reveal">
+					<h2>Contact Us</h2>
+					<p>Call ahead for reservations, private events, or just drop by for your favorite brew.</p>
+					<ul class="contact-list">
+						<li><strong>Phone:</strong> <a href="tel:01229623119">01229623119</a></li>
+						<li><strong>WhatsApp:</strong> <a href="https://wa.me/201229623119" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></li>
+						<li><strong>Address:</strong> El Gamea Street, Zagazig, Sharqia</li>
+						<li><strong>Working Hours:</strong> Daily from 9:00 AM to 2:00 AM</li>
+					</ul>
+					<form class="contact-form" action="#" method="post">
+						<label for="name">Name</label>
+						<input id="name" name="name" type="text" placeholder="Your name" required>
+
+						<label for="message">Message</label>
+						<textarea id="message" name="message" rows="4" placeholder="Tell us what you need" required></textarea>
+
+						<button type="submit" class="btn btn-primary">Send Message</button>
+					</form>
+				</div>
+				<div class="contact-map reveal">
+					<iframe
+						title="Golden Brew map location"
+						src="https://www.google.com/maps?q=El+Gamea+Street,+Zagazig,+Sharqia,+Egypt&output=embed"
+						loading="lazy"
+						referrerpolicy="no-referrer-when-downgrade"></iframe>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-wrap">
+			<p class="footer-brand">Golden Brew Cafe</p>
+			<p class="copyright">&copy; 2026 Golden Brew Cafe. All rights reserved.</p>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
+
